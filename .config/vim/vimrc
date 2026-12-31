@@ -1,0 +1,20 @@
+syntax enable
+
+hi Normal guibg=NONE ctermbg=NONE
+
+set si
+
+set number
+
+set mouse=a
+
+set tabstop=4
+set shiftwidth=0
+
+"To map <Esc> to exit terminal-mode"
+tnoremap <Esc> <C-\><C-n>
+
+"===[ Curosr Shape ]==="
+let &t_SI = "\<Esc>[6 q"
+let &t_SR = "\<Esc>[4 q"
+let &t_EI = "\<Esc>[2 q"

@@ -1,0 +1,13 @@
+/*
+!.gitignore
+!.profile
+!.bashrc
+!.bash_aliases
+!.bash_logout
+
+!.config
+.config/*
+!.config/labwc
+!.config/nvim
+!.config/tmux
+!.config/vim

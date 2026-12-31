@@ -1,0 +1,24 @@
+{
+  "plugins": {
+    "moonfly": {
+      "rev": "261664f92ed51cf0c077555b2d4b2530307eac17",
+      "src": "https://github.com/bluz71/vim-moonfly-colors"
+    },
+    "newpaper.nvim": {
+      "rev": "f9ea8f5b1deab2cbc126e667afb8566456d03f56",
+      "src": "https://github.com/yorik1984/newpaper.nvim"
+    },
+    "nvim-lspconfig": {
+      "rev": "d592c1e6ad9a0a01b3d5ed3f0345d68407167181",
+      "src": "https://github.com/neovim/nvim-lspconfig"
+    },
+    "seoul256.vim": {
+      "rev": "0357ff3e44faab66c98bc98dfc89c834e37012da",
+      "src": "https://github.com/junegunn/seoul256.vim"
+    },
+    "tokyonight.nvim": {
+      "rev": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
+      "src": "https://github.com/folke/tokyonight.nvim"
+    }
+  }
+}
